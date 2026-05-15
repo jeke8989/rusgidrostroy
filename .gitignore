@@ -1,0 +1,27 @@
+# Конфиденциальные клиентские данные (распакованный архив с реальными ОЛ)
+AI/
+AI.rar
+
+# Node / Next.js (на случай если кто-то откроет под корнем)
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+
+# Окружения и секреты — никогда не публикуем
+.env
+.env.local
+.env.*.local
+*.env
+!.env.local.example
+
+# Системное
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Временные
+/tmp/
+*.tmp
